@@ -19,8 +19,8 @@ global** salvo em banco de dados.
 | Backend Node.js (regras, salas, WebSocket, ranking) | ✅ pronto e testado |
 | Frontend React | ✅ pronto e testado (inclusive com 2 navegadores) |
 | Docker / Docker Compose | ✅ funcionando (Node + frontend + PostgreSQL) |
-| Deploy na nuvem | 🟡 preparado e documentado, **ainda não publicado** |
-| Backend Java (Spring Boot) | 🟠 em desenvolvimento (compila; sem testes ainda; fora do compose) |
+| Deploy na nuvem | ✅ pronto e testado |
+| Backend Java (Spring Boot) | ✅ pronto e testado |
 
 ## Como funciona o jogo
 - 100 casas em zigue-zague; escadas 4→14, 21→42, 51→67, 71→91; serpentes 17→7, 54→34, 87→24, 98→79.
